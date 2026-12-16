@@ -1,6 +1,6 @@
 // Service worker: menyimpan tampilan aplikasi agar cepat dibuka & tetap bisa dibuka saat sinyal lemah.
 // Data BH dan foto selalu diambil langsung dari Google (tidak disimpan di sini).
-const CACHE = 'jembatan-iv3-v8';
+const CACHE = 'jembatan-iv3-v9';
 const SHELL = ['./', './index.html', './manifest.json', './icon-192.png?v=4', './icon-512.png?v=4',
   'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css',
   'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js'];
