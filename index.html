@@ -185,7 +185,7 @@ const api=()=>API_URL||ls.get('bh_api')||'';
 let PIN=ls.get('bh_pin')||ss.get('bh_pin')||'';
 const toast=(t,ms)=>{const e=$('toast');e.textContent=t;e.style.display='block';clearTimeout(toast.h);toast.h=setTimeout(()=>e.style.display='none',ms||2600)};
 const status=(t,err)=>{const e=$('status');e.textContent=t||'';e.className=err?'err':'';e.style.display=t?'block':'none'};
-const photoUrl=(id,w)=>'https://drive.google.com/thumbnail?id='+encodeURIComponent(id)+'&sz=w'+(w||600);
+const photoUrl=(id,w)=>'https://lh3.googleusercontent.com/d/'+encodeURIComponent(id)+'=w'+(w||600);   // alamat gambar publik Google Drive, tidak butuh login
 const keyOf=s=>{const m=String(s).toUpperCase().match(/BH\s*\.?\s*(\d+)\s*([A-Z])?(?![A-Z0-9])/);return m?'BH.'+m[1]+(m[2]||''):String(s).trim().toUpperCase()};
 function lokasi(no){const t=String(no).trim().split(/\s+/).pop().toUpperCase();
  if(t.includes('-')){const[a,b]=t.split('-');if(NM[a]&&NM[b])return['Antara','Antara '+NM[a]+' – '+NM[b]]}
